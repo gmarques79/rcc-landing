@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RCC - Polícia Militar no Habbo</title>
+    <link rel="shortcut icon" href="https://i.imgur.com/442U4xk.png" type="image/png"/>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="nav-container">
+            <nav class="navbar">
+                <div class="logo">RCC</div>
+
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#sobre"><i class="fa-solid fa-shield-halved"></i>Sobre</a></li>
+                    <li><a href="#companhias"><i class="fa-solid fa-users-gear"></i>Companhias</a></li>
+                    <li><a href="#estatisticas"><i class="fa-solid fa-chart-line"></i>Estatísticas</a></li>
+                </ul>
+
+                <div class="nav-extras">
+                    <button id="theme-toggle" class="theme-btn">🌙</button>
+                    <button id="menu-btn" class="menu-btn">☰</button>
+                </div>
+            </nav>
+        </div>
+
+        <section class="hero">
+            <div class="hero-container">
+                
+                <div class="hero-text">
+                    <div class="status-badge">
+                        <span class="dot"></span> Status: <strong>Alistamento Aberto</strong>
+                    </div>
+                    
+                    <h1>Revolução Contra <br> <span class="highlight">o Crime</span></h1>
+                    <p id="typewriter-text"></p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#sobre" class="btn btn-primary">Conhecer a RCC</a>
+                        <a href="https://discord.com" class="btn btn-outline" target="blank">Ver Documentos</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://www.habbo.com.br/habbo-imaging/avatarimage?user=AGUA.1598&action=wav&direction=4&head_direction=3&gesture=sml&size=l" alt="Soldado RCC" class="floating-avatar">
+                    </div>
+
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section id="sobre" class="section sobre-split">
+    
+            <div class="sobre-split">
+                <div class="sobre-img-container">
+                    <div class="logo-glow"></div> <img src="https://i.imgur.com/YFcjFTG.png" class="sobre-img" alt="Brasão RCC">
+                </div>
+
+                <div class="sobre-info">
+                    <h3>Quem Somos</h3>
+                    <h2>A Elite da Segurança no Habbo</h2>
+                    <p>
+                        Fundada com o propósito de manter a ordem e a justiça, a <strong>Revolução Contra o Crime (RCC)</strong> é a maior organização militar em atividade.
+                    </p>
+                    
+                    <ul class="sobre-lista">
+                        <li><i class="fa-solid fa-shield-halved"></i> Hierarquia Organizada</li>
+                        <li><i class="fa-solid fa-users"></i> Comunidade Ativa</li>
+                        <li><i class="fa-solid fa-medal"></i> Carreira Sólida</li>
+                    </ul>
+
+                    <a href="https://www.policiarcc.com/forum" class="btn btn-primary" target="blank">Ler História Completa</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="companhias" class="section">
+            <h2>Companhias da Polícia RCC</h2>
+            <div class="cards">
+
+                <!-- TREINADORES -->
+                <div class="card cia-card cia-treinadores">
+                    <img src="https://imgur.com/ekyZCyX.png" class="cia-logo" alt="Logotipo da Companhia dos Treinadores">
+                    <h3>Companhia dos Treinadores</h3>
+                    <p>
+                        A Companhia dos Treinadores é a primeira da história da Polícia RCC. 
+                        Desde então, vem capacitando soldados e sargentos para fortalecer a instituição!
+                    </p>
+                </div>
+
+                <!-- INSTRUTORES -->
+                <div class="card cia-card cia-instrutores">
+                    <img src="https://i.imgur.com/2HJ0aLw.png" class="cia-logo" alt="Logotipo da Companhia">
+                    <h3>Companhia dos Instrutores</h3>
+                    <p>Somos o berço da instituição e desde 2012 estamos capacitando recrutas e cabos a se tornarem futuros líderes dignos da honraria que porta a nossa Polícia RCC.</p>
+                </div>
+
+                <!-- SUPERVISORES -->
+                <div class="card cia-card cia-supervisores">
+                    <img src="https://imgur.com/YFNt7wq.png" class="cia-logo" alt="Logotipo da Companhia">
+                    <h3>Companhia dos Supervisores</h3>
+                    <p>Desde 2009 capacitando soldados, cabos, subtenentes e executivos da Polícia RCC com aulas autênticas e de excelência.</p>
+                </div>
+
+                <!-- PROFESSORES -->
+                <div class="card cia-card cia-professores">
+                    <img src="https://imgur.com/gNPV5hw.png" class="cia-logo" alt="Logotipo da Companhia">
+                    <h3>Companhia dos Professores</h3>
+                    <p>Desde 2012 ensinando e mostrando o que a cultura e a ortografia têm de melhor para oferecer à Polícia RCC e à vida de cada usuário, seja ele cabo, sargento, subtenente ou qualquer outro.</p>
+                </div>
+
+                <!-- EFE -->
+                <div class="card cia-card cia-efe">
+                    <img src="https://imgur.com/vzxKvjW.png" class="cia-logo" alt="Logotipo da Companhia">
+                    <h3>Escola de Formação de Executivos</h3>
+                    <p>Desde 2015 como referência na capacitação de executivos da Polícia RCC, promovendo formação de alta qualidade e conhecimentos sobre o Corpo Executivo.</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="estatisticas" class="section">
+            <h2>Estatísticas da RCC</h2>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <span class="number" data-target="15000">0</span>
+                    <p>Policiais Registrados</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-medal"></i>
+                    </div>
+                    <span class="number" data-target="2500">0</span>
+                    <p>Promoções Mensais</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <span class="number" data-target="300">0</span>
+                    <p>Aulas Realizadas</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="cta-section">
+            <div class="cta-content">
+                <h2>Pronto para se alistar?</h2>
+                <p>Junte-se à Revolução Contra o Crime e faça a diferença no Habbo Hotel. O Alto Comando Supremo aguarda por você.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary">Acessar Quartel</a>
+                    <a href="#" class="btn btn-outline">Entrar no Discord</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-col">
+                <h3 class="footer-logo">RCC</h3>
+                <p>Desde 2007 protegendo e servindo a comunidade com honra, lealdade e justiça.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#companhias">Companhias</a></li>
+                    <li><a href="#estatisticas">Estatísticas</a></li>
+                    <li><a href="#">Documentos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Conecte-se</h4>
+                <ul class="social-links">
+                    <li><a href="#">Discord Oficial</a></li>
+                    <li><a href="#">Twitter / X</a></li>
+                    <li><a href="#">Fórum da RCC</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Polícia RCC — Desenvolvido para fins de aprendizado.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" title="Voltar ao Topo">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
